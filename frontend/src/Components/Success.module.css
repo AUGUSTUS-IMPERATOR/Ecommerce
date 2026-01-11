@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@100..900&display=swap');
+
+.title {
+  color: #595959;
+  font-size: 3rem;
+  font-weight: bolder;
+}
+
+.order {
+  font-size: 2rem;
+  font-family: "Handjet", sans-serif;
+  font-weight: 700;
+  color: #4caf50;
+}

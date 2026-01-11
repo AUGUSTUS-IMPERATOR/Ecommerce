@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: white;
+  color: #333;
+  transition: left 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 60px;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  padding: 15px 20px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sidebar ul li:hover {
+  background-color: #444;
+}
+
+.toggle-btn {
+  position: fixed;
+  top: 70px;
+  left: 20px;
+  z-index: 1000;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.toggle-btn input[type="checkbox"] {
+  display: none;
+}
+
+.toggle-btn span {
+  display: block;
+  background: black;
+  border-radius: 10px;
+  height: 7px;
+  width: 35px;
+  margin: 6px 0;
+  transition: 0.4s cubic-bezier(0.68, -0.6, 0.32, 1.6);
+}
+
+.toggle-btn span:nth-of-type(1) {
+  width: 35px;
+}
+
+.toggle-btn span:nth-of-type(2) {
+  width: 35px;
+}
+
+.toggle-btn span:nth-of-type(3) {
+  width: 35px;
+}
+
+.toggle-btn input[type="checkbox"]:checked ~ span:nth-of-type(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.toggle-btn input[type="checkbox"]:checked ~ span:nth-of-type(2) {
+  opacity: 0;
+}
+
+.toggle-btn input[type="checkbox"]:checked ~ span:nth-of-type(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
